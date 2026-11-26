@@ -2,6 +2,7 @@
 services:
   app:
     build: .
+    image: ghcr.io/mar-0601/node-mvc-app:1.0
     container_name: peliculas_app
     ports:
       - "3000:3000"
@@ -25,4 +26,3 @@ services:
 
 volumes:
   mongo_data:
-

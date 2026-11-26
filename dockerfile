@@ -1,5 +1,8 @@
 # 1. Utilizamos una imagen de Node.js
-FROM node:22 
+FROM node:22
+
+# Vinculamos la imagen con nuestro repositorio de GitHub
+LABEL org.opencontainers.image.source=https://github.com/Mar-0601/node-mvc_examen_DAW
 
 # 2. Creamos el directorio de trabajo
 WORKDIR /app
