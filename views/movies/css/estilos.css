@@ -1,0 +1,71 @@
+/* Estilos generales */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #141414;
+    color: white;
+}
+
+/* Cabecera */
+h1 {
+    text-align: center;
+    padding: 30px;
+    color: #6e59e7;
+}
+
+/* Lista de películas */
+ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    list-style: none;
+}
+
+.boton {
+    display: inline-block;
+
+    background-color: #7e54ff;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.boton:hover {
+    background-color: #6606b0;
+}
+
+.contenedor-boton {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.contenedor-formulario {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+/* Tarjetas */
+li {
+    background-color: #242424;
+    padding: 20px;
+    border-radius: 10px;
+    width: 220px;
+    transition: transform 0.3s;
+}
+
+/* Efecto al pasar el ratón */
+li:hover {
+    transform: scale(1.05);
+}
+
+/* Título de película */
+li strong {
+    color: #6e59e7;
+}
